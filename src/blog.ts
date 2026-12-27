@@ -1,7 +1,7 @@
 import { getCollection } from 'astro:content';
 
-export const title = 'Hoàng’s notebook';
-export const description = 'Notes on programming languages, compilers, and the tools I build to understand them.';
+export const title = 'Hoàng';
+export const description = 'Notes on code.';
 
 export async function posts() {
   const entries = await getCollection('posts');
