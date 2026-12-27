@@ -1,0 +1,49 @@
+---
+import Page from '../layouts/Page.astro';
+import { description, formatDate, posts } from '../blog';
+---
+<Page>
+  <section class="intro">
+    <div>
+      <h1>Hi, I’m Hoàng<span>.</span></h1>
+      <p>{description}</p>
+    </div>
+    <img src="/desk.svg" width="234" height="180" alt="" />
+  </section>
+  <section id="writing">
+    <h2>Writing</h2>
+    {(await posts()).map(({ id, data }) => (
+      <a href={`/${id}/`}>
+        <time datetime={data.date.toISOString()}>{formatDate(data.date)}</time>
+        <div>
+          <h3>{data.title}</h3>
+          <p>{data.description}</p>
+        </div>
+        <span aria-hidden="true">→</span>
+      </a>
+    ))}
+  </section>
+</Page>
+<style>
+  .intro {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem; padding: clamp(3.5rem, 8vw, 5rem) 0;
+  }
+  .intro p { max-width: 26rem; font-size: 1.13rem; margin-top: .75rem; }
+  .intro img { max-width: 32%; height: auto; }
+  p { margin: 0; color: var(--muted); }
+  h2 { font-size: .8rem; letter-spacing: .13em; text-transform: uppercase; margin-bottom: 1rem; }
+  #writing a {
+    display: grid; grid-template-columns: 7rem 1fr auto; gap: 1rem; align-items: baseline;
+    border-top: 1px solid var(--rule); padding: 1.6rem 0;
+  }
+  h3 { margin: 0 0 .4rem; font: 550 1.65rem/1.2 var(--serif); letter-spacing: -.025em; }
+  span { color: var(--accent); }
+  #writing span { font-size: 1.3rem; }
+  @media (max-width: 620px) {
+    .intro { flex-direction: column-reverse; align-items: start; gap: 1.75rem; padding: 2.5rem 0; }
+    .intro img { max-width: 9rem; }
+    #writing a { grid-template-columns: 1fr auto; gap: .5rem; padding-top: 1.2rem; }
+    time { grid-column: 1 / -1; }
+  }
+</style>

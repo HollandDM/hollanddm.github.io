@@ -1,0 +1,30 @@
+---
+import { render } from 'astro:content';
+import Page from '../layouts/Page.astro';
+import { formatDate, posts } from '../blog';
+
+export async function getStaticPaths() {
+  return (await posts()).map(post => ({ params: { id: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { title, date, description } = post.data;
+const { Content } = await render(post);
+---
+<Page heading={title} summary={description}>
+  <article>
+    <time datetime={date.toISOString()}>{formatDate(date)}</time>
+    <h1>{title}</h1>
+    <Content />
+    <a href="/#writing">← All writing</a>
+  </article>
+</Page>
+<style>
+  article { max-width: 38rem; margin: clamp(3rem, 8vw, 5rem) auto; font-size: 1.1rem; line-height: 1.75; overflow-wrap: anywhere; }
+  h1 { margin: .75rem 0 2rem; font-size: clamp(2.25rem, 6vw, 3.4rem); }
+  article :global(a) { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+  article > a { display: inline-block; margin-top: 1.5rem; font-size: .9rem; }
+  article :global(pre) { overflow-x: auto; padding: 1rem; border-radius: .5rem; }
+  article :global(code) { font-size: .87em; }
+  article :global(img) { max-width: 100%; height: auto; }
+</style>

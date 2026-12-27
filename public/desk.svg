@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 234 180" fill="none" stroke="#302f28" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round">
+  <title>A ginger cat napping on a terminal beside a cup of coffee</title>
+  <ellipse cx="118" cy="154" rx="107" ry="13" fill="#e6e3d9" stroke="none"/>
+  <!-- Case and display -->
+  <path d="M63 124h103v15H63z" fill="#b2aa96"/>
+  <rect x="53" y="42" width="121" height="91" rx="8" fill="#c4bca9"/>
+  <rect x="50" y="42" width="104" height="91" rx="8" fill="#f2e9d4"/>
+  <rect x="59" y="51" width="86" height="61" rx="7" fill="#cdc2ab"/>
+  <rect x="64" y="56" width="77" height="52" rx="6" fill="#283e39"/>
+  <path d="m77 73 8 7-8 7m14 0h10" stroke="#c0edac" stroke-width="4"/>
+  <path d="M72 64h25" stroke="#536d60"/>
+  <path d="M105 121h34m-8 4h6M161 105h6m-6 5h6m-6 5h6"/>
+  <rect x="62" y="118" width="7" height="7" rx="1" fill="#eb7542"/>
+  <!-- Cat -->
+  <path d="M79 42c-5-16 15-31 38-31 28 0 37 14 43 28l-9 3Z" fill="#ed894a"/>
+  <path d="M115 13q0 7 5 11m7-10q0 5 5 9" stroke="#af482a" stroke-width="4"/>
+  <path d="M132 34c34-13 31 21 31 32 0 17 19 18 19 4" stroke-width="12"/>
+  <path d="M132 34c34-13 31 21 31 32 0 17 19 18 19 4" stroke="#ed894a" stroke-width="7.5"/>
+  <path d="M159 53h8m-8 8h8m-7 8 8-2" stroke="#af482a" stroke-width="3"/>
+  <path d="M66 33 68 12l13 9q8-3 16 0l12-9-1 21c0 16-42 16-42 0Z" fill="#f39859"/>
+  <path d="M75 31q4 4 8 0m9 0q4 4 8 0m-14 4h3l-1.5 2zM62 34l7 1m-6 5 6-2m36-3 7-1m-6 4 6 2" stroke-width="1.6"/>
+  <path d="M107 39q8-9 16 0c6 9-18 9-16 0Z" fill="#ffce92"/>
+  <path d="m39 31 6-1-5 7 7-1m-2-20 9-2-6 10 9-2" stroke-width="1.8"/>
+  <!-- Keyboard and mouse -->
+  <path d="m59 140-12 15v5h107v-5l-10-15Z" fill="#f2e9d4"/>
+  <path d="M48 155h105m-90-10h77m-81 5h83" stroke-width="1.6"/>
+  <path d="M67 145h70m-74 5h20m35 0h20" stroke="#f2e9d4" stroke-dasharray="1 6"/>
+  <path d="M172 127c25 0 33 9 17 16"/>
+  <path d="M180 144q6-5 13-1l7 10q3 6-7 7h-11q-10 0-7-6Z" fill="#f2e9d4"/>
+  <path d="m178 149 17-1m-9-5 1 5" stroke-width="1.5"/>
+  <!-- Coffee -->
+  <path d="M19 126C1 122 7 142 21 140" stroke-width="6"/>
+  <path d="M19 126C1 122 7 142 21 140" stroke="#f2e9d4" stroke-width="2"/>
+  <path d="m16 121 3 24q10 6 22 0l3-24Z" fill="#ed7942"/>
+  <ellipse cx="30" cy="121" rx="14" ry="3.5" fill="#784332"/>
+  <path d="M25 111c-8-8 7-9 0-19m10 17c-4-5 5-8 1-13" stroke="#9b9787" stroke-width="1.8"/>
+</svg>
